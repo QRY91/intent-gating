@@ -1,0 +1,17 @@
+[project]
+name = "claude-in-factorio"
+uroboro_project = "doug-nauvis"
+description = "Policy for claude-in-factorio autonomous agent"
+
+[policy]
+allowed_paths = ["mod/**/*.lua", "bridge/**/*.py"]
+allowed_operations = ["create", "modify", "delete"]
+# The self-modification boundary: agent cannot touch its own toolchain
+denied_paths = ["factorioctl/**/*", "Cargo.toml", "Cargo.lock"]
+
+[gates]
+required = ["intent", "scope", "diff", "compile", "test"]
+intent_window_secs = 300
+diff_base = "HEAD"
+self_modification_paths = ["factorioctl/**/*", "Cargo.toml", "Cargo.lock"]
+allow_interface_changes = false

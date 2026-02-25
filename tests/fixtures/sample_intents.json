@@ -1,0 +1,42 @@
+[
+  {
+    "project": "doug-nauvis",
+    "entry_type": "dec",
+    "timestamp": "2026-02-25T09:00:00Z",
+    "content": "Modify control.lua to fix inserter logic over filing bug and waiting — blocks all downstream tasks",
+    "scope": ["mod/**/*.lua"],
+    "tags": ["factorio", "inserter"]
+  },
+  {
+    "project": "doug-nauvis",
+    "entry_type": "cap",
+    "timestamp": "2026-02-25T09:01:00Z",
+    "content": "ROOT CAUSE: insert_items uses surface_preamble instead of character_preamble",
+    "scope": ["mod/control.lua"],
+    "tags": ["factorio"]
+  },
+  {
+    "project": "doug-nauvis",
+    "entry_type": "fix",
+    "timestamp": "2026-02-25T09:02:00Z",
+    "content": "Aligned insert_items and extract_items to character_preamble pattern",
+    "scope": ["mod/control.lua"],
+    "tags": ["factorio"]
+  },
+  {
+    "project": "doug-nauvis",
+    "entry_type": "dec",
+    "timestamp": "2026-02-25T08:30:00Z",
+    "content": "Modify bridge parser to handle new log format over keeping legacy parser — reduces maintenance burden",
+    "scope": ["bridge/**/*.py"],
+    "tags": ["bridge"]
+  },
+  {
+    "project": "doug-nauvis",
+    "entry_type": "dec",
+    "timestamp": "2026-02-25T09:05:00Z",
+    "content": "Modify player entity reference in surface preamble over filing bug and waiting — blocks all downstream tasks",
+    "scope": ["factorioctl/src/**/*.rs"],
+    "tags": ["self-modification", "critical"]
+  }
+]

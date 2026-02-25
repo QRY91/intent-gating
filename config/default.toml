@@ -1,0 +1,13 @@
+[project]
+name = "default"
+uroboro_project = "default"
+description = "Default policy configuration"
+
+[policy]
+allowed_paths = ["src/**/*.rs", "tests/**/*.rs", "config/**/*.toml"]
+allowed_operations = ["create", "modify"]
+denied_paths = []
+
+[gates]
+required = ["intent", "scope"]
+intent_window_secs = 300
